@@ -61,7 +61,6 @@ ol {
   flex-shrink: 0;
 }
 
-/* ИСПРАВЛЕНО: убран дубликат position: relative */
 .content__list {
   position: relative;
   display: flex;
@@ -192,7 +191,6 @@ ol {
   opacity: 1;
 }
 
-/* Подчеркивание появляется на всю зону лейбла, как требует чек-лист */
 .search-form__checkbox-list .search-form__label:hover .search-form__label-text {
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -313,4 +311,6 @@ ol {
 
 .content__list-item {
   padding-inline: 3px;
+}
+.contenr {
 }
